@@ -2,6 +2,10 @@
 
 Bem-vindo ao **Dashboard de Transparência Municipal**, uma ferramenta inteligente e de código aberto criada para transformar dados burocráticos de finanças públicas em visuais modernos, alertas automáticos e relatórios com linguagem cidadã.
 
+## 🌍 Acesso ao Sistema (Live)
+- **Frontend / Site:** [https://transparencia-municipal.vercel.app](https://transparencia-municipal.vercel.app)
+- **Backend / API:** [https://transparencia-municipal.onrender.com](https://transparencia-municipal.onrender.com)
+
 ![Dashboard Preview](https://via.placeholder.com/1200x600?text=Dashboard+Inteligente)
 
 ## 📌 Principais Funcionalidades
