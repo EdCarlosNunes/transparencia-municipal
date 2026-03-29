@@ -4,8 +4,8 @@ import React, { useState, useEffect } from "react";
 import { PieChart, Pie, Cell, Tooltip as RechartsTooltip, ResponsiveContainer, BarChart, Bar, LineChart, Line, XAxis, YAxis, CartesianGrid, Legend } from "recharts";
 import { Building2, TrendingUp, TrendingDown, Pickaxe, Landmark, Search, Filter, X, Trophy, HelpCircle, FileText, CheckCircle2, AlertTriangle, Coins } from "lucide-react";
 
-// Mock das rotas que seriam chamadas do FastAPI
-const URL_BASE = "http://localhost:8000/api";
+// API URL hospedada no Render
+const URL_BASE = "https://transparencia-municipal.onrender.com/api";
 
 const DicionarioTooltip = ({ termo, explicacao }: { termo: string, explicacao: string }) => (
   <div className="group relative inline-flex items-center cursor-help ml-1 align-middle">
